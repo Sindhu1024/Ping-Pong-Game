@@ -64,12 +64,12 @@ python --version
 ### **3. Run the game** 
 python main.py
 
-📜 License
+## 📜 License
 
 No license has been added yet.
 Choose one (MIT/GPL/Apache) if you plan to share or distribute this project.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Created by C Sindhu Sharma
 
