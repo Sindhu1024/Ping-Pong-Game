@@ -59,9 +59,9 @@ Make sure Python 3.x is installed:
 ```bash
 python --version
 ```
-2. Clone the project
+### **2. Clone the project** 
 
-3. Run the game
+### **3. Run the game** 
 python main.py
 
 📜 License
