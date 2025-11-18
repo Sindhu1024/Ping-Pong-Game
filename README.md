@@ -72,4 +72,5 @@ Choose one (MIT/GPL/Apache) if you plan to share or distribute this project.
 👨‍💻 Author
 
 Created by C Sindhu Sharma
-If you enjoy this project, consider ⭐ starring the repository on GitHub!
+
+If you enjoyed this project, consider ⭐ starring the repository on GitHub!
